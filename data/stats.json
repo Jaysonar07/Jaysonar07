@@ -1,8 +1,8 @@
 {
   "total_contributions": 41,
-  "current_streak": 3,
+  "current_streak": 0,
   "active_days": 10,
-  "window_days": 364,
+  "window_days": 358,
   "busiest_day": "Nov 26",
   "busiest_day_count": 7,
   "monthly": [
@@ -56,15 +56,6 @@
     }
   ],
   "weeks": [
-    [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
     [
       0,
       0,
@@ -523,6 +514,9 @@
       4,
       2,
       0
+    ],
+    [
+      0
     ]
   ],
   "month_markers": [
@@ -531,47 +525,47 @@
       "label": "Dec"
     },
     {
-      "week_idx": 4,
+      "week_idx": 3,
       "label": "Jan"
     },
     {
-      "week_idx": 9,
+      "week_idx": 8,
       "label": "Feb"
     },
     {
-      "week_idx": 13,
+      "week_idx": 12,
       "label": "Mar"
     },
     {
-      "week_idx": 17,
+      "week_idx": 16,
       "label": "Apr"
     },
     {
-      "week_idx": 21,
+      "week_idx": 20,
       "label": "May"
     },
     {
-      "week_idx": 26,
+      "week_idx": 25,
       "label": "Jun"
     },
     {
-      "week_idx": 30,
+      "week_idx": 29,
       "label": "Jul"
     },
     {
-      "week_idx": 34,
+      "week_idx": 33,
       "label": "Aug"
     },
     {
-      "week_idx": 39,
+      "week_idx": 38,
       "label": "Sep"
     },
     {
-      "week_idx": 43,
+      "week_idx": 42,
       "label": "Oct"
     },
     {
-      "week_idx": 48,
+      "week_idx": 47,
       "label": "Nov"
     }
   ]
