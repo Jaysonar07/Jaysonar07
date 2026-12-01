@@ -2,14 +2,10 @@
   "total_contributions": 41,
   "current_streak": 0,
   "active_days": 10,
-  "window_days": 359,
+  "window_days": 360,
   "busiest_day": "Nov 26",
   "busiest_day_count": 7,
   "monthly": [
-    {
-      "label": "Dec",
-      "count": 0
-    },
     {
       "label": "Jan",
       "count": 0
@@ -53,6 +49,10 @@
     {
       "label": "Nov",
       "count": 16
+    },
+    {
+      "label": "Dec",
+      "count": 0
     }
   ],
   "weeks": [
@@ -517,6 +517,7 @@
     ],
     [
       0,
+      0,
       0
     ]
   ],
@@ -568,6 +569,10 @@
     {
       "week_idx": 47,
       "label": "Nov"
+    },
+    {
+      "week_idx": 51,
+      "label": "Dec"
     }
   ]
 }
